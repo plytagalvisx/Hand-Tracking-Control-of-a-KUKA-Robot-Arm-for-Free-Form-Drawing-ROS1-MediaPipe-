@@ -1,0 +1,8 @@
+prefix=/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel
+
+Name: tiago_pcl_tutorial
+Description: Description of tiago_pcl_tutorial
+Version: 2.0.4
+Cflags: -I/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/include
+Libs: -L${prefix}/lib 
+Requires: roscpp dynamic_reconfigure sensor_msgs

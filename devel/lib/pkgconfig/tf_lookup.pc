@@ -1,0 +1,8 @@
+prefix=/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel
+
+Name: tf_lookup
+Description: Description of tf_lookup
+Version: 0.0.1
+Cflags: -I/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/include -I/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/src/assignment_5/tf_lookup/include
+Libs: -L${prefix}/lib 
+Requires: actionlib_msgs geometry_msgs message_runtime tf

@@ -1,0 +1,8 @@
+prefix=/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel
+
+Name: pal_walking_msgs
+Description: Description of pal_walking_msgs
+Version: 0.15.0
+Cflags: -I/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/include
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs humanoid_nav_msgs message_runtime

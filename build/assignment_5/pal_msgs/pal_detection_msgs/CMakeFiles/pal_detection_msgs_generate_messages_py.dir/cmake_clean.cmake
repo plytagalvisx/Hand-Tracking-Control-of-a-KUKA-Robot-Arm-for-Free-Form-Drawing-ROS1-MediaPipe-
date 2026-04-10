@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_Detection2d.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_Detections2d.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_FaceDetection.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_FaceDetections.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_FaceThermalDetections.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_Gesture.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_LegDetections.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_Obstacle.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_Obstacles.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_PersonDetection.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_PersonDetections.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RecognizeObjectsAction.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RecognizeObjectsActionFeedback.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RecognizeObjectsActionGoal.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RecognizeObjectsActionResult.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RecognizeObjectsFeedback.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RecognizeObjectsGoal.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RecognizeObjectsResult.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RecognizedActions.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RecognizedObject.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RecognizedObjectArray.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_RotatedDetection2d.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_TexturedObjectDetection.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/_WaveDetection.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/msg/__init__.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/srv/_AddTexturedObject.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/srv/_ChangeObjectRecognizerModel.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/srv/_Recognizer.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/srv/_SelectTexturedObject.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/srv/_SetDatabase.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/srv/_StartEnrollment.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/srv/_StopEnrollment.py"
+  "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/lib/python3.11/site-packages/pal_detection_msgs/srv/__init__.py"
+  "CMakeFiles/pal_detection_msgs_generate_messages_py"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang )
+  include(CMakeFiles/pal_detection_msgs_generate_messages_py.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

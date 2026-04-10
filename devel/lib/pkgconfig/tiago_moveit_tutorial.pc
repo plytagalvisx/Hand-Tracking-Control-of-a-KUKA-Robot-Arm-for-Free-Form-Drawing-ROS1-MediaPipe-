@@ -1,0 +1,8 @@
+prefix=/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel
+
+Name: tiago_moveit_tutorial
+Description: Description of tiago_moveit_tutorial
+Version: 2.0.4
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,2 @@
+set(pal_motion_model_msgs_MESSAGE_FILES "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/src/assignment_5/pal_msgs/pal_motion_model_msgs/msg/MotionModelList.msg;/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/src/assignment_5/pal_msgs/pal_motion_model_msgs/msg/MotionModelMap.msg;/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/src/assignment_5/pal_msgs/pal_motion_model_msgs/msg/MotionModel.msg")
+set(pal_motion_model_msgs_SERVICE_FILES "/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/src/assignment_5/pal_msgs/pal_motion_model_msgs/srv/GetMotionMap.srv")

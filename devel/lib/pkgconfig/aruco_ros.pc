@@ -1,0 +1,8 @@
+prefix=/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel
+
+Name: aruco_ros
+Description: Description of aruco_ros
+Version: 3.1.3
+Cflags: -I/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/devel/include -I/Users/milenavilcinskaite/Downloads/ros1_kuka_ws/src/assignment_5/aruco_ros/aruco_ros/include
+Libs: -L${prefix}/lib -laruco_ros_utils
+Requires: aruco sensor_msgs tf
